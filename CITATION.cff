@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use ibm1-toolkit in your research, please cite it using the metadata below."
+title: "ibm1-toolkit: exact IBM-1 and IBM-1-CM spectra and B(E2) values, with a gamma-soft Bohr Hamiltonian solver"
+type: software
+authors:
+  - family-names: "Alsayd"
+    given-names: "Abdalhady"
+    email: "abdalhadyalsayd321@gmail.com"
+    orcid: "https://orcid.org/0009-0001-3069-5443"
+repository-code: "https://github.com/Abdalhadyy/IBM1-Toolkit"
+url: "https://github.com/Abdalhadyy/IBM1-Toolkit"
+license: MIT
+version: "0.1.0"
+date-released: "2026-12-27"
+keywords:
+  - interacting boson model
+  - IBM-1
+  - nuclear structure
+  - collective models
+  - B(E2)
+  - Bohr Hamiltonian
+  - gamma-soft
+  - E(5)
